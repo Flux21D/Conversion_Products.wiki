@@ -1,0 +1,8 @@
+=PDF to ePub 3 Fixed Layout Conversion - Automation Tool
+----
+
+How to Run the Script:
+
+* * * * * * Open Command Prompt in the Windows using Run Command
+* * * * * * Go to the Script path in the Command Prompt (E:\PDF_ePub3_FL)
+* * * * * * Type index.bat "input Path"
